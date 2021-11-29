@@ -1,6 +1,7 @@
 ## Spring Boot를 이용한 RESTful Web Services 개발
 - 강의: 인프런(https://www.inflearn.com/course/spring-boot-restful-web-services/dashboard)
 - 강사: Dowon Lee
+- https://github.com/edowon/restful-web-service
 
 ## 교육과정
 48 강의
