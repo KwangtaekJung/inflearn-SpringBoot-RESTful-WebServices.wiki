@@ -26,7 +26,7 @@
 12 : 41
 - [[Spring Boot Project 구조 확인과 실행 방법]]
 15 : 50
--[[ HelloWorld Controller 추가]]
+- [[HelloWorld Controller 추가]]
 10 : 59
 - [[HelloWorld Bean 추가]]
 16 : 43
