@@ -1,3 +1,6 @@
+### localhost:8080/v2/api-docs
+
+### localhost:8088/swagger-ui.html
 
 
 ### 최신 Spring Boot 2.4.x와 Swagger 연동해서 사용하실 경우에는 다음과 같이 버전을 변경해서 사용하시기 바랍니다.
