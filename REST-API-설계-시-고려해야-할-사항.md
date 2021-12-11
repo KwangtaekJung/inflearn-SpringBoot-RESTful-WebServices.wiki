@@ -1,0 +1,23 @@
+- Consumer first
+- Make best use of HTTP
+- Request mehtods
+  - GET
+  - POST
+  - PUT
+  - DELETE
+- Response Status
+  - 200
+  - 404
+  - 400
+  - 201
+  - 401
+- No secure info in URI
+- Use plurals
+  - prefer /users to /user
+  - prefer /users/1 to /users/1
+- User nouns for resources
+- For exceptions
+  - define a consistent approach
+    - /search
+    - PUT /gists/{id}/star
+    - DELETE /gists/{id}/star
